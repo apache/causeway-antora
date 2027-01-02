@@ -59,6 +59,10 @@
             <hr class="navbar-divider"/>
             <span class="navbar-item navbar-heading">Viewers</span>
             <a class="navbar-item" href="{{siteRootPath}}/vw/latest/about.html">Web UI (Wicket)</a>
+            {{#if site.components.webcomponents}}
+            <a class="navbar-item" href="{{siteRootPath}}/webcomponents/latest/htmx/getting-started.html">Web UI (HTMX)</a>
+            <a class="navbar-item" href="{{siteRootPath}}/webcomponents/latest/vue/getting-started.html">Web UI (Vue)</a>
+            {{/if}}
             <a class="navbar-item" href="{{siteRootPath}}/gqlv/latest/about.html">GraphQL API</a>
             <a class="navbar-item" href="{{siteRootPath}}/vro/latest/about.html">REST API (Restful Objects)</a>
             <hr class="navbar-divider"/>
@@ -81,7 +85,8 @@
             <a class="navbar-item" href="{{siteRootPath}}/userguide/latest/titlecache/about.html">Title Cache</a>
             <hr class="navbar-divider"/>
             <span class="navbar-item navbar-heading">Security</span>
-            <a class="navbar-item" href="{{siteRootPath}}/security/latest/secman/about.html">Secman</a>
+            <a class="navbar-item" href="{{siteRootPath}}/security/latest/secman/about.html">SecMan</a>
+            <a class="navbar-item" href="{{siteRootPath}}/security/latest/secman/authentication-spring.html">SecMan Spring Authentication</a>
             <a class="navbar-item" href="{{siteRootPath}}/security/latest/audittrail/about.html">Audit Trail</a>
             <a class="navbar-item" href="{{siteRootPath}}/security/latest/spring-oauth2/about.html">Spring OAuth2 Integration</a>
             <a class="navbar-item" href="{{siteRootPath}}/security/latest/sessionlog/about.html">Session Log</a>
